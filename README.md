@@ -4,6 +4,10 @@ SmartWaste Hybrid · Kota Yogyakarta — interactive prototype for the Smart Cit
 
 The application is a simulation, not a deployed system. All operational data shown in the UI is illustrative and labeled "Data ilustrasi".
 
+## Demo video
+
+[![Tonton Demo Video](https://img.shields.io/badge/Tonton_Demo_Video-2ea44f?style=for-the-badge)](docs/demo-smartwaste.mp4)
+
 ## Run locally
 
 ```bash
